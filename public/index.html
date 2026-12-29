@@ -260,8 +260,9 @@
                 <h2>Kabari kami</h2>
                 <p>Semoga kita bisa bertemu di hari bahagia ini. Jika berhalangan hadir, doa dan ucapan Anda tetap
                     berarti bagi kami.</p>
-                <form id="konfirmasi" name="RSVP" method="post" action="/" data-netlify="true"
+                <form id="konfirmasi" name="RSVP" method="post" data-netlify="true"
                     netlify-honeypot="bot-field">
+                    <input type="hidden" name="form-name" value="RSVP">
                     <label hidden>Biarkan kosong<input name="bot-field" tabindex="-1" autocomplete="off"></label>
                     <label for="nama">Nama</label><input id="nama" name="Nama" placeholder="Nama Anda"
                         autocomplete="name" required maxlength="75" pattern=".*\S.*">
@@ -376,7 +377,7 @@
             <div class="actions"></svg><button class="btn border" id="return">Kembali ke Sampul</button>
             </div>
             </main>
-    <script src="undangan.js"></script>
+    <script src="undangan.js?v=rsvp2"></script>
     <script src="qr-undangan.js"></script>
     <script src="buku-tamu.js"></script>
 </body>

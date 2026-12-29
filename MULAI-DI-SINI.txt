@@ -1,3 +1,27 @@
+SINTA & ILHAM   •   PEMERIKSAAN RSVP
+
+Paket ini mengikuti berkas undagan baru.zip. RSVP menggunakan Netlify Forms.
+Buku tamu menggunakan Netlify Functions. Paket ini tetap memiliki tombol
+Bagikan dan tautan berdasarkan nama. Tidak ada halaman admin privat di sini.
+
+1. Buka proyek undanganilham-sinta di https://app.netlify.com/
+   Pilih Forms → Form detection. Jika ada tombol Enable form detection,
+   klik tombol itu. Jika tombolnya Disable form detection, biarkan saja
+   karena deteksi sudah aktif.
+2. Ekstrak ZIP. Ikuti petunjuk deploy di bawah dari folder yang memuat
+   netlify.toml. Pastikan targetnya proyek yang sama. Folder public
+   adalah direktori publik. Jangan menaruh folder proyek di dalam public.
+3. Sesudah deploy produksi selesai, periksa menu Forms. Nama RSVP harus
+   ada. Bila hilang, periksa log deploy pada bagian pemrosesan Forms
+   dan pastikan public/index.html termasuk dalam hasil deploy. Pastikan
+   alamat utama memakai deploy terbaru, bukan hanya tautan pratinjau.
+4. Buka https://undanganilham-sinta.netlify.app/ di jendela privat baru.
+   Kirim satu RSVP percobaan dan periksa entri di Forms → RSVP.
+   Periksa daftar spam bila entri tidak ada di daftar terverifikasi.
+   Catatan yang dikirim melalui Ucapan tidak masuk ke daftar RSVP.
+5. Gunakan data contoh dan jangan membagikan undangan sebelum hasil uji
+   muncul di Netlify. Versi ini tidak mengimpor jawaban lama dari sistem lain.
+
 YAASINTA & ILHAM    •    19 JUNI 2027
 Buku tamu, konfirmasi kehadiran, dan rekap Excel
 

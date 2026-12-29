@@ -72,40 +72,46 @@ function updateFields(){
 }
 form.onchange=updateFields;updateFields();
 const safeText=s=>/^[=+\-@＝＋－＠]/u.test(s.trim())?"'"+s.trim():s.trim();
-let lastPayload='', requestId;
 form.onsubmit=async event=>{
  event.preventDefault();
  if(submit.disabled)return;
- const isNetlify=form.name==='RSVP';
- if(location.protocol==='file:'||(isNetlify&&!form.querySelector('input[name="form-name"]'))){
-  note.textContent='Formulir belum aktif di halaman ini. Silakan gunakan tautan undangan yang sudah aktif.';
+ if(location.protocol==='file:'){
+  note.textContent='File ini dibuka dari perangkat Anda. Gunakan tautan undangan online untuk mengirim RSVP.';
   note.classList.add('gagal');return;
  }
  const data=new URLSearchParams(new FormData(form));
+ data.set('form-name','RSVP');
  data.set('Nama',safeText($('#nama').value));
  data.set('Ucapan',safeText($('#pesan').value));
  if(answer()!=='Hadir'){data.set('Acara','');data.set('Jumlah','0')}
- if(!isNetlify){
-  if(lastPayload!==data.toString()){requestId=crypto.randomUUID();lastPayload=data.toString()}
-  data.set('id',requestId);
- }
  const fields=[...form.elements].filter(el=>!el.disabled&&'disabled' in el);
  fields.forEach(el=>el.disabled=true);
  form.setAttribute('aria-busy','true');
  note.classList.remove('gagal');
  note.textContent='Sedang mengirim konfirmasi…';
  $('#teksKirim').textContent='Mengirim…';
+ let failure='Pengiriman belum dapat dipastikan. Periksa koneksi Anda atau hubungi Sinta dan Ilham.';
  const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),20000);
  try{
-  const result=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data.toString(),signal:controller.signal});
-  if(!result.ok||(!isNetlify&&!(await result.json()).ok))throw Error();
+  const result=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data.toString(),signal:controller.signal});
+  if(!result.ok){
+   failure=[404,405].includes(result.status)
+    ?'Layanan RSVP belum tersedia ('+result.status+'). Silakan hubungi Sinta dan Ilham.'
+    :'Server belum menerima RSVP ('+result.status+'). Silakan coba lagi nanti.';
+   throw Error();
+  }
+  const responseText=await result.text();
+  if(/<form\b[^>]*\b(?:name=["']?RSVP\b|id=["']?konfirmasi\b)/i.test(responseText)){
+   failure='Penyimpanan RSVP belum dapat dipastikan. Silakan hubungi Sinta dan Ilham.';
+   throw Error();
+  }
   form.hidden=true;
   $('#ringkasan').textContent=answer()==='Hadir'?$('#sesi').value+' · '+$('#jumlah').value+' orang':answer();
   $('#diterima').hidden=false;
   $('#diterima').focus({preventScroll:true});
  }catch{
   note.classList.add('gagal');
-  note.textContent='Kami belum menerima kepastian pengiriman. Periksa koneksi internet, lalu coba lagi.';
+  note.textContent=failure;
   $('#teksKirim').textContent='Kirim ulang';
   fields.forEach(el=>el.disabled=false);updateFields();
  }finally{clearTimeout(timer);form.removeAttribute('aria-busy')}
