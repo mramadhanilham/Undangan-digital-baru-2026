@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Yaasinta Ilham//Pernikahan//ID
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:akad-ilham-yaasinta-20270619@kapuas.local
+DTSTAMP:20261227T120000Z
+SEQUENCE:1
+DTSTART:20270619T020000Z
+SUMMARY:Akad Nikah Yaasinta & Ilham
+LOCATION:Graha UPB\, Jl. Komodor Yos Sudarso No. 1\, Pontianak Barat
+URL:https://maps.app.goo.gl/JcJrUqcB7vwJoqpq7
+DESCRIPTION:09.00 WIB sampai selesai
+END:VEVENT
+BEGIN:VEVENT
+UID:resepsi-ilham-yaasinta-20270619@kapuas.local
+DTSTAMP:20261227T120000Z
+SEQUENCE:1
+DTSTART:20270619T063000Z
+DTEND:20270619T100000Z
+SUMMARY:Resepsi Yaasinta & Ilham
+LOCATION:Graha UPB\, Jl. Komodor Yos Sudarso No. 1\, Pontianak Barat
+URL:https://maps.app.goo.gl/JcJrUqcB7vwJoqpq7
+DESCRIPTION:13.30 sampai 17.00 WIB
+END:VEVENT
+END:VCALENDAR

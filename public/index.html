@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Sinta &amp; Ilham — 19 Juni 2027</title>
+    <meta name="theme-color" content="#173d39">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description"
+        content="Undangan pernikahan Sinta dan Ilham. Sabtu, 19 Juni 2027 di Graha UPB, Pontianak.">
+    <link rel="preload" as="font" href="CormorantGaramond_400Regular_Italic.woff" type="font/woff" crossorigin>
+    <link rel="stylesheet" href="gaya.css">
+</head>
+
+<body>
+    <svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <g id="sprig" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"
+                fill="none">
+                <path
+                    d="M3 14Q26 20 47 13T85 10M18 16Q24 13 26 7M32 16Q39 19 48 21M48 13Q52 9 57 5M61 10Q66 13 74 14" />
+                <path fill="currentColor" stroke="none"
+                    d="M13 16Q5 9 1 13Q4 17 13 16M23 12Q22 6 31 3Q31 8 23 12M29 16Q17 16 12 23Q23 23 29 16M39 18Q50 17 55 24Q46 24 39 18M38 15Q37 7 46 5Q45 12 38 15M52 10Q54 2 63 1Q60 7 52 10M66 12Q76 11 82 18Q71 18 66 12M72 9Q82 3 91 10Q81 13 72 9" />
+                <circle cx="34" cy="10" r="1.6" />
+                <circle cx="59" cy="17" r="1.8" />
+            </g>
+            <symbol id="vine" viewBox="0 0 92 26">
+                <use href="#sprig" />
+            </symbol>
+            <symbol id="envelope" viewBox="0 0 24 24">
+                <rect x="2" y="4.5" width="20" height="15" rx="2" />
+                <path d="M3 6l9 7 9-7M3 18l6.5-7M21 18l-6.5-7" />
+            </symbol>
+            <symbol id="calendar" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="16" rx="2" />
+                <path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5" />
+            </symbol>
+            <symbol id="marker" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1116 0Z" />
+                <circle cx="12" cy="10" r="3" />
+            </symbol>
+            <symbol id="chat" viewBox="0 0 24 24">
+                <path d="M4 17a10 10 0 114 4l-6 1Z" />
+                <path d="M8 7q0 7 8 9l1-2-3-1-1 1q-3-2-3-4l1-1-1-2Z" />
+            </symbol>
+        </defs>
+    </svg>
+    <audio id="audio" loop preload="none" src="Nyoman.mp4"></audio>
+    <button id="music" class="sound" aria-label="Putar musik" title="Putar musik" aria-pressed="false">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 18V5l11-2v13M9 9l11-2" />
+            <ellipse cx="6" cy="18" rx="3" ry="2.6" />
+            <ellipse cx="17" cy="16" rx="3" ry="2.6" />
+            <path class="slash" d="M3 3l18 18" />
+        </svg></button>
+    <header id="sampul" class="cover">
+        <picture aria-hidden="true">
+            <source media="(max-aspect-ratio:1/1)" srcset="kapuas-vertikal.webp"><img src="kapuas.webp" alt=""
+                fetchpriority="high">
+        </picture>
+        <div id="light" aria-hidden="true"></div>
+        <div class="invitation">
+            <p class="kicker">Undangan Pernikahan</p>
+            <h1>Sinta<span class="and"><svg aria-hidden="true">
+                        <use href="#vine" />
+                    </svg>&amp;<svg aria-hidden="true">
+                        <use href="#vine" />
+                    </svg></span>Ilham</h1>
+            <time datetime="2027-06-19">Sabtu, 19 Juni 2027</time>
+            <div class="portraits" role="group" aria-label="Foto sampul Sinta dan Ilham">
+                <div class="paintings">
+                    <img class="shown" src="foto/sampul-1.webp" width="756" height="672" fetchpriority="high"
+                        alt="Yaasinta dan Ilham tersenyum sambil memperlihatkan cincin">
+                    <img src="foto/sampul-2.webp" width="756" height="669"
+                        alt="Yaasinta dan Ilham mengangkat tangan dengan cincin ke arah kamera" aria-hidden="true">
+                    <img src="foto/sampul-3.webp" width="756" height="671"
+                        alt="Yaasinta dan Ilham duduk berdampingan dalam busana merah muda" aria-hidden="true">
+                </div>
+                <div class="pager" role="group" aria-label="Pilih foto">
+                    <button aria-label="Foto pertama" aria-pressed="true"></button><button aria-label="Foto kedua"
+                        aria-pressed="false"></button><button aria-label="Foto ketiga" aria-pressed="false"></button>
+                    <button id="toggleSlides" aria-label="Jeda pergantian foto"><svg class="icon" viewBox="0 0 24 24"
+                            aria-hidden="true">
+                            <path d="M8 6v12M16 6v12" stroke-width="3" />
+                            <path d="M7 5l11 7-11 7Z" fill="currentColor" />
+                        </svg></button>
+                </div>
+            </div>
+            <div class="guest">
+                <p>Kepada Yth. Bapak/Ibu/Saudara/i</p><strong id="penerima">Tamu Undangan</strong>
+            </div>
+            <button id="open" class="btn"><svg class="icon">
+                    <use href="#envelope" />
+                </svg>Buka Undangan</button>
+        </div>
+    </header>
+    <main hidden>
+        <nav aria-label="Bagian undangan">
+            <button id="back" aria-label="Kembali ke sampul">Y <i>&amp;</i> I</button>
+            <a href="#mempelai">Mempelai</a><a href="#kisah" class="wide">Kisah</a><a href="#acara">Acara</a><a
+                href="#galeri" class="wide">Galeri</a><a href="#rsvp">RSVP</a><a href="#ucapan">Ucapan</a><a
+                href="#hadiah" class="wide">Hadiah</a>
+            <button id="more" aria-label="Buka menu" aria-expanded="false" aria-controls="links"><svg class="icon"
+                    viewBox="0 0 24 24">
+                    <path d="M3 5h18M3 12h18M3 19h18" />
+                </svg></button>
+            <div id="links" hidden><a href="#pembuka">Pembuka</a><a href="#mempelai">Kedua mempelai</a><a
+                    href="#kisah">Kisah kami</a><a href="#acara">Acara &amp; lokasi</a><a href="#galeri">Galeri
+                    foto</a><a href="#rsvp">Konfirmasi kehadiran</a><a href="#ucapan">Ucapan &amp; doa</a><a
+                    href="#hadiah">Amplop digital</a><a href="#penutup">Penutup &amp; bagikan</a></div>
+        </nav>
+        <section id="pembuka" tabindex="-1">
+            <div class="frame"><img src="cincin.webp" width="1122" height="1402"
+                    alt="Sepasang cincin pernikahan di atas tenun songket"></div>
+            <div class="letter">
+                <p lang="ar" dir="rtl">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+                <blockquote>“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu istri-istri dari
+                    jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu
+                    rasa kasih dan sayang.”<cite>QS. Ar-Rum, ayat 21</cite></blockquote>
+                <svg class="vine" aria-hidden="true">
+                    <use href="#vine" />
+                </svg>
+                <p class="salute">Assalamu’alaikum warahmatullahi wabarakatuh</p>
+                <p>Dengan memohon rahmat dan rida Allah SWT, kami sekeluarga mengundang Bapak, Ibu, dan Saudara sekalian
+                    untuk menghadiri pernikahan putri dan putra kami.</p>
+                <a class="btn" href="#acara"><svg class="icon">
+                        <use href="#calendar" />
+                    </svg>Lihat Jadwal</a>
+            </div>
+        </section>
+        <section id="mempelai">
+            <h2>Kedua mempelai</h2>
+            <div class="pair">
+                <article><img loading="lazy" src="foto/sinta.jpeg" alt="Yaasinta mengenakan toga wisuda">
+                    <h3>Sinta</h3>
+                    <p class="fullname">Yaasinta Lafasha Nabila, S.Si.</p>
+                    <p>Putri pertama dari<br>Toto Subiakto, S.Hut. &amp; Uray Santi Murni, S.Sos.</p>
+                    <a href="https://instagram.com/Yaas_nabila" target="_blank"
+                        rel="noopener noreferrer">@Yaas_nabila</a>
+                </article>
+                <span aria-hidden="true">&amp;</span>
+                <article><img loading="lazy" src="foto/ilham.jpeg" alt="Ilham mengenakan toga wisuda">
+                    <h3>Ilham</h3>
+                    <p class="fullname">M. Ilham Ramadani, S.Si., M.Si.</p>
+                    <p>Putra bungsu dari<br>H. Astar &amp; Hj. Sohimah</p>
+                    <a href="https://instagram.com/Mramadhan_Ilham" target="_blank"
+                        rel="noopener noreferrer">@Mramadhan_Ilham</a>
+                </article>
+            </div>
+        </section>
+        <section id="kisah">
+            <div class="chapter">
+                <p class="kicker">2017 – 2027</p>
+                <h2>Kisah kami</h2>
+                <img loading="lazy" src="foto/bersama.jpeg" width="1600" height="1066"
+                    alt="Yaasinta dan Ilham saling tersenyum di taman">
+            </div>
+            <ol>
+                <li><span>2017</span>
+                    <h3>Pertama bertemu</h3>
+                    <p>Waktu itu, kami hanya dua orang yang baru saling mengenal. Siapa sangka, pertemuan sederhana itu
+                        akan kami ceritakan lagi sepuluh tahun kemudian?</p>
+                </li>
+                <li><span>2019</span>
+                    <h3>Mulai dekat</h3>
+                    <p>Selalu ada saja yang ingin kami ceritakan. Di sela obrolan panjang dan tawa, kami mulai
+                        menantikan percakapan berikutnya.</p>
+                </li>
+                <li><span>2022</span>
+                    <h3>Resmi bersama</h3>
+                    <p>Kami memutuskan untuk menjalin hubungan. Sejak itu, kami belajar saling mendengarkan dan
+                        menemani, termasuk saat hari terasa berat.</p>
+                </li>
+                <li><span>2026</span>
+                    <h3>Lamaran</h3>
+                    <p>Dengan restu kedua keluarga, kami melangkah lebih jauh. Di hari lamaran, kami menyampaikan niat
+                        untuk membangun keluarga bersama.</p>
+                </li>
+                <li><span>19 Juni 2027</span>
+                    <h3>Menuju pelaminan</h3>
+                    <p>Di kota tempat Sungai Kapuas mengalir, kami akan mengikat janji di hadapan Allah SWT dan
+                        orang-orang tercinta. Sejak hari itu, kami akan pulang ke rumah yang sama.</p>
+                </li>
+            </ol>
+        </section>
+        <section id="acara">
+            <div class="kicker" id="phase">Menuju Hari Bahagia</div>
+            <h2>Sabtu, 19 Juni 2027</h2>
+            <div class="timer" role="timer" aria-label="Hitung mundur menuju akad">
+                <div><b>00</b>Hari</div>
+                <div><b>00</b>Jam</div>
+                <div><b>00</b>Menit</div>
+                <div><b>00</b>Detik</div>
+            </div>
+            <div class="schedule">
+                <div>
+                    <h3>Akad Nikah</h3>
+                    <p>09.00 WIB – selesai</p>
+                </div>
+                <div>
+                    <h3>Resepsi</h3>
+                    <p>13.30 – 17.00 WIB</p>
+                </div>
+            </div>
+            <div class="venue">
+                <h3>Graha UPB</h3>
+                <p>Universitas Panca Bhakti<br>Jl. Komodor Yos Sudarso No. 1, Pontianak Barat<br>Kota Pontianak,
+                    Kalimantan Barat</p>
+            </div>
+            <div class="actions"><a class="btn warm" href="https://maps.app.goo.gl/JcJrUqcB7vwJoqpq7"
+                    rel="noopener noreferrer" target="_blank"><svg class="icon">
+                        <use href="#marker" />
+                    </svg>Peta Kampus UPB</a>
+                <a class="btn line"
+                    href="https://www.google.com/maps/dir/?api=1&amp;destination=-0.0044055%2C109.3026588"
+                    target="_blank" rel="noreferrer noopener">Petunjuk Arah</a>
+                <a class="btn line" href="Yaasinta-Ilham.ics" download="Yaasinta-Ilham.ics"><svg class="icon">
+                        <use href="#calendar" />
+                    </svg>Simpan ke Kalender</a>
+            </div>
+            <details class="map">
+                <summary>Lihat peta kampus</summary><iframe title="Lokasi kampus Universitas Panca Bhakti di Pontianak"
+                    loading="lazy" referrerpolicy="no-referrer"
+                    data-src="https://www.google.com/maps?q=-0.0044055,109.3026588&amp;z=17&amp;output=embed"
+                    allowfullscreen></iframe>
+            </details>
+        </section>
+        <section id="galeri">
+            <p class="kicker">Yaasinta &amp; Ilham</p>
+            <h2>Galeri foto</h2>
+            <div class="album"><button class="shot" aria-label="Perbesar foto 1"><img loading="lazy"
+                        src="foto/gal1.webp" width="1000" height="1500"
+                        alt="Yaasinta dan Ilham memperlihatkan cincin ke arah kamera"></button>
+                <button class="shot" aria-label="Perbesar foto 2"><img loading="lazy" src="foto/gal2.webp" width="1000"
+                        height="1500" alt="Yaasinta merangkul Ilham dari belakang"></button>
+                <button class="shot" aria-label="Perbesar foto 3"><img loading="lazy" src="foto/gal3.webp" width="1000"
+                        height="1500" alt="Yaasinta duduk di samping Ilham yang menunjuk kamera"></button>
+                <button class="shot" aria-label="Perbesar foto 4"><img loading="lazy" src="foto/gal4.webp" width="1000"
+                        height="1500" alt="Yaasinta dan Ilham membuat tanda hati dengan tangan"></button>
+                <button class="shot" aria-label="Perbesar foto 5"><img loading="lazy" src="foto/gal5.webp" width="1000"
+                        height="1500" alt="Yaasinta dan Ilham tersenyum sambil memiringkan kepala"></button>
+                <button class="shot" aria-label="Perbesar foto 6"><img loading="lazy" src="foto/gal6.webp" width="1000"
+                        height="1500" alt="Yaasinta dan Ilham berpose berdekatan"></button>
+                <button class="shot" aria-label="Perbesar foto 7"><img loading="lazy" src="foto/gal7.webp" width="1000"
+                        height="1500" alt="Yaasinta menggandeng Ilham sambil menunjukkan cincin"></button>
+                <button class="shot" aria-label="Perbesar foto 8"><img loading="lazy" src="foto/gal8.webp" width="1000"
+                        height="1500" alt="Yaasinta dan Ilham mengintip dari dua sisi"></button>
+            </div>
+        </section>
+        <dialog id="zoom" aria-label="Galeri foto"><button class="close" aria-label="Tutup galeri"
+                autofocus>×</button><img id="large" alt="">
+            <div class="controls"><button id="previous">Sebelumnya</button><span id="index"
+                    aria-live="polite"></span><button id="next">Berikutnya</button></div>
+        </dialog>
+        <section id="rsvp">
+            <div class="reply">
+                <p class="kicker">Konfirmasi Kehadiran</p>
+                <h2>Kabari kami</h2>
+                <p>Semoga kita bisa bertemu di hari bahagia ini. Jika berhalangan hadir, doa dan ucapan Anda tetap
+                    berarti bagi kami.</p>
+                <form id="konfirmasi" name="RSVP" method="post" action="/" data-netlify="true"
+                    netlify-honeypot="bot-field">
+                    <label hidden>Biarkan kosong<input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                    <label for="nama">Nama</label><input id="nama" name="Nama" placeholder="Nama Anda"
+                        autocomplete="name" required maxlength="75" pattern=".*\S.*">
+                    <fieldset>
+                        <legend>Apakah Anda akan hadir?</legend>
+                        <div class="choose"><label><input type="radio" name="Kehadiran" value="Hadir" checked
+                                    required>Ya, saya hadir</label><label><input type="radio" name="Kehadiran"
+                                    value="Berhalangan">Berhalangan</label><label><input type="radio" name="Kehadiran"
+                                    value="Masih ragu">Masih ragu</label></div>
+                    </fieldset>
+                    <div id="rincian">
+                        <div><label for="sesi">Acara</label><select name="Acara" id="sesi">
+                                <option>Resepsi</option>
+                                <option>Akad nikah</option>
+                                <option>Akad dan resepsi</option>
+                            </select></div>
+                        <div><label for="jumlah">Jumlah orang</label><input type="number" min="1" max="4" value="1"
+                                name="Jumlah" id="jumlah" inputmode="numeric" required></div>
+                    </div>
+                    <label for="pesan">Pesan pribadi <span>(opsional)</span></label><textarea name="Ucapan" id="pesan"
+                        rows="3" maxlength="600" placeholder="Hanya dibaca oleh Sinta dan Ilham"></textarea>
+                    <button id="kirim" class="btn" type="submit"><svg class="icon" aria-hidden="true">
+                            <use href="#envelope" />
+                        </svg><span id="teksKirim">Kirim Konfirmasi</span></button>
+                    <p class="note" id="hasil" role="status" aria-live="polite">Jawaban Anda akan kami gunakan untuk
+                        mempersiapkan acara.</p>
+                </form>
+                <div id="diterima" role="status" tabindex="-1" hidden>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="m7 12 3 3 7-7" />
+                    </svg>
+                    <h3>Terima kasih!</h3>
+                    <p>Konfirmasi Anda telah terkirim.</p>
+                    <p id="ringkasan"></p><a href="#ucapan">Tulis ucapan di buku tamu</a>
+                </div>
+            </div>
+            <aside aria-label="Potret kedua mempelai">
+                <img src="foto/sampul-2.webp"
+                    alt="Yaasinta dan Ilham tersenyum sambil menunjukkan cincin di tangan mereka" width="756"
+                    height="669">
+            </aside>
+        </section>
+        <section id="ucapan" aria-labelledby="judul-doa">
+            <svg class="vine" aria-hidden="true">
+                <use href="#vine" />
+            </svg>
+            <h2 id="judul-doa">Ucapan &amp; Doa</h2>
+            <p>Setiap doa yang kalian titipkan di sini akan kami baca bersama.</p>
+            <div class="buku">
+                <form id="buku-tamu" action="/.netlify/functions/ucapan" method="post">
+                    <label hidden>Kosongkan<input name="situs" tabindex="-1" autocomplete="off"></label>
+                    <label for="penulis">Nama yang ditampilkan</label>
+                    <input id="penulis" name="nama" autocomplete="name" required maxlength="75" placeholder="Nama Anda">
+                    <label for="doa">Ucapan untuk Sinta &amp; Ilham</label>
+                    <textarea id="doa" name="pesan" rows="4" required maxlength="600"
+                        placeholder="Selamat menempuh hidup baru…"></textarea>
+                    <div class="batas"><span>Nama dan ucapan akan terlihat oleh tamu lain.</span><span
+                            id="tersisa">0/600</span></div>
+                    <button class="btn" type="submit"><svg class="icon" aria-hidden="true">
+                            <use href="#envelope" />
+                        </svg><span>Kirim Ucapan</span></button>
+                    <p id="hasil-doa" class="note" role="status"></p>
+                </form>
+                <div class="kiriman">
+                    <div class="judul-kiriman">
+                        <h3>Pesan para tamu</h3><button type="button" id="muat-doa" aria-label="Muat ulang ucapan"
+                            title="Muat ulang ucapan"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20 10a8 8 0 1 0-1 6M20 4v6h-6" />
+                            </svg></button>
+                    </div>
+                    <p id="info-doa" role="status">Memuat ucapan…</p>
+                    <div id="kumpulan"></div>
+                    <button id="doa-lain" type="button" hidden>Lihat lebih banyak</button>
+                </div>
+            </div>
+        </section>
+        <section id="hadiah">
+            <p class="kicker">Tanda kasih</p>
+            <h2>Amplop digital</h2>
+            <p>Doa restu Anda sangat berarti bagi kami. Jika ingin mengirimkan hadiah, Anda dapat memilih rekening atau
+                alamat di bawah ini.</p>
+            <details>
+                <summary>Rekening &amp; alamat pengiriman</summary>
+                <div class="banks">
+                    <div>
+                        <h3>Bank BCA</h3><strong id="bca">6665377702</strong>
+                        <p>a.n. Yaasinta Lafasha Nabila</p><button data-copy="bca" class="btn line">Salin rekening
+                            BCA</button>
+                    </div>
+                    <div>
+                        <h3>Bank Mandiri</h3><strong id="mandiri">1460021258020</strong>
+                        <p>a.n. M. Ilham Ramadani</p><button data-copy="mandiri" class="btn line">Salin rekening
+                            Mandiri</button>
+                    </div>
+                </div>
+                <div class="physical">
+                    <h3>Pengiriman hadiah</h3>
+                    <p id="alamat">Jl. Raya Kakap, Gg. Antara, Kompleks Mega Graha Blok I19</p>
+                    <button class="btn line" data-copy="alamat">Salin alamat</button>
+                </div>
+            </details>
+        </section>
+        <section id="penutup"><svg class="vine" aria-hidden="true">
+                <use href="#vine" />
+            </svg>
+            <h2>Terima kasih</h2>
+            <p>Kehadiran Bapak, Ibu, dan Saudara sekalian merupakan kehormatan dan kebahagiaan bagi kami. Terima kasih
+                atas setiap doa dan restu untuk pernikahan kami.</p>
+            <p class="salute">Wassalamu’alaikum warahmatullahi wabarakatuh</p>
+            <p class="sign">Sinta &amp; Ilham</p><time datetime="2027-06-19">19 • 06 • 2027</time>
+            <div class="actions"></svg><button class="btn border" id="return">Kembali ke Sampul</button>
+            </div>
+            </main>
+    <script src="undangan.js"></script>
+    <script src="qr-undangan.js"></script>
+    <script src="buku-tamu.js"></script>
+</body>
+
+</html>

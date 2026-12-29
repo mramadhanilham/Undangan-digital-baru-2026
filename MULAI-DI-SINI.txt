@@ -1,0 +1,45 @@
+YAASINTA & ILHAM    •    19 JUNI 2027
+Buku tamu, konfirmasi kehadiran, dan rekap Excel
+
+CARA MEMASANG DI NETLIFY
+
+Ekstrak ZIP. Jaga folder public, netlify, package.json dan netlify.toml tetap bersama. 
+Gunakan proyek Netlify yang sama untuk mempertahankan alamat undangan dan data yang sudah ada.
+Jangan hanya menyeret folder public ke Netlify Drop. Buku tamu memerlukan Netlify Functions.
+
+1. Masuk ke Netlify, buka proyek undangan dan pilih Forms. Jika belum aktif, pilih Enable form detection sebelum menerbitkan ulang.
+2. Pasang Node.js LTS dari https://nodejs.org/ bila belum ada. Di Windows, buka folder yang berisi netlify.toml, ketik cmd di bilah alamat File Explorer, lalu tekan Enter.
+3. Jalankan perintah di bawah satu per satu di folder tersebut. Saat diminta, masuk ke akun Netlify dan pilih proyek undangan yang benar.
+
+   npm install
+   npx netlify-cli login
+   npx netlify-cli link
+   npx netlify-cli deploy
+
+4. Buka URL pratinjau yang muncul. Periksa nama proyek dan tampilan situs. Ucapan percobaan dapat ikut tampil di situs produksi karena memakai penyimpanan proyek yang sama.
+5. Jika sudah siap menampilkan undangan di alamat proyek, jalankan
+
+   npx netlify-cli deploy --prod
+
+Jika memakai Git, unggah isi folder ke repositori privat yang terhubung dengan proyek Netlify. Pengaturan ada di netlify.toml. Netlify akan memasang dependensi saat membangun proyek.
+
+CARA MEMERIKSA
+
+Buka undangan di dua perangkat. Pilih Ucapan, tulis nama dan pesan lalu pilih Kirim Ucapan. Di perangkat kedua, tekan tombol muat ulang pada bagian Pesan para tamu. Pesan juga diperbarui sekitar setiap 30 detik saat bagian ini terlihat. Membuka index.html langsung dari komputer tidak menjalankan layanan penyimpanan.
+
+Nama dan ucapan di buku tamu dapat dilihat para pengunjung undangan. Teks dibatasi 600 karakter. Tautan web dan kolom kosong ditolak. Versi Netlify menyimpan hingga 3.000 ucapan aktif di Netlify Blobs. Catatan RSVP dan pesan pribadi tidak tampil di buku tamu. Data Netlify terpisah dari versi privat di ChatGPT.
+
+MENGHAPUS UCAPAN DI NETLIFY (OPSIONAL)
+
+Di pengaturan proyek Netlify, tambahkan variabel lingkungan KUNCI_UCAPAN untuk Functions. Isi dengan nilai rahasia yang acak dan unik, minimal 16 karakter. Jangan masukkan nilai itu ke berkas situs atau tautan. Deploy ulang.
+Buka alamat undangan Netlify dengan tambahan #kelola-ucapan di ujung URL. Buka undangan, pilih Ucapan, kemudian pilih Hapus pada pesan yang dimaksud. Masukkan kunci hanya saat diminta. Server akan menolak penghapusan tanpa kunci yang benar.
+
+REKAP RSVP
+
+Pilih Forms → RSVP → Download as CSV di Netlify. Buka public/rekap.html di komputer dan pilih CSV itu. Pilih Unduh Excel untuk menyimpan file .xlsx. Rekap kehadiran hanya memuat jawaban RSVP. Ucapan publik tidak menambah hitungan tamu. Jangan memasukkan CSV atau Excel berisi data tamu ke folder public.
+
+Dokumentasi
+https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/
+https://docs.netlify.com/build/data-and-storage/netlify-blobs/
+https://docs.netlify.com/manage/forms/setup/
+https://docs.netlify.com/manage/forms/submissions/
